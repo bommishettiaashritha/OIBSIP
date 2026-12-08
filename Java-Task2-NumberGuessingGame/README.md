@@ -1,10 +1,10 @@
-# Number Guessing Game
+# Number Guessing Game – Java
 
 ## Internship
-Oasis Infobyte – Java Development Internship
+Oasis Infobyte – Java Development Internship (OIBSIP)
 
 ## Project Description
-The Number Guessing Game is a simple Java console-based application in which the computer generates a random number between 1 and 100. The user has seven attempts to guess the correct number.
+The Number Guessing Game is a console-based Java application in which the computer generates a random number between 1 and 100. The player gets seven attempts to guess the correct number.
 
 ## Features
 - Random number generation.
@@ -16,9 +16,9 @@ The Number Guessing Game is a simple Java console-based application in which the
 
 ## Technologies Used
 - Java
-- Scanner Class
-- Random Class
-- Loops and Conditional Statements
+- Random class
+- Scanner class
+- Loops and conditional statements
 
 ## How to Run
 
@@ -26,27 +26,33 @@ The Number Guessing Game is a simple Java console-based application in which the
 2. Open the terminal.
 3. Compile the program:
 
-   javac NumberGuessingGame.java
+```bash
+javac NumberGuessingGame.java
+```
 
 4. Run the program:
 
-   java NumberGuessingGame
+```bash
+java NumberGuessingGame
+```
 
 ## Project Structure
 
 ```text
 Java-Task2-NumberGuessingGame/
-│
-├── screenshots/
-│   ├── correct_guess.png
-│   ├── Game_over.png
-│   ├── game-start.png
-│   └── Play again and final score.png
-│
 ├── NumberGuessingGame.java
-├── NumberGuessingGame.class
-└── README.md
+├── README.md
+└── screenshots/
 ```
+
+## Learning Outcomes
+- Understanding Java basics.
+- Using loops and conditional statements.
+- Generating random numbers.
+- Handling user input.
+- Implementing score tracking.
 
 ## Developed By
 B. Aashritha
+
+Java Development Intern – Oasis Infobyte (OIBSIP)
