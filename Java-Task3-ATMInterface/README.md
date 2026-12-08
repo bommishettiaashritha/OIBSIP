@@ -1,13 +1,13 @@
-# ATM Interface – Java Project
+# ATM Interface – Java
 
 ## Internship
 Oasis Infobyte – Java Development Internship (OIBSIP)
 
-## Project Overview
-The ATM Interface is a console-based Java application that simulates basic ATM operations. It allows users to securely log in using their User ID and PIN and perform banking transactions.
+## Project Description
+The ATM Interface is a console-based Java application that simulates basic ATM operations. Users can log in using their User ID and PIN and perform different banking transactions.
 
 ## Features
-- User authentication with a maximum of 3 attempts.
+- User authentication with a maximum of three attempts.
 - Check account balance.
 - Withdraw money.
 - Deposit money.
@@ -23,25 +23,6 @@ The ATM Interface is a console-based Java application that simulates basic ATM o
 - Scanner
 - Java Date and Time API
 
-## Project Structure
-```text
-Java-Task3-ATMInterface/
-│
-├── Main.java
-├── ATM.java
-├── Account.java
-├── Bank.java
-├── Transaction.java
-├── README.md
-│
-└── screenshots/
-    ├── 01-login.png
-    ├── 02-deposit-balance.png
-    ├── 03-withdrawal.png
-    ├── 04-successful-transfer.png
-    └── 05-invalid-transfer.png
-```
-
 ## Test Login Details
 
 | User ID | PIN | Initial Balance |
@@ -53,7 +34,7 @@ Java-Task3-ATMInterface/
 
 1. Open the project folder in VS Code.
 2. Open the terminal.
-3. Compile the Java files:
+3. Compile all Java files:
 
 ```bash
 javac *.java
@@ -65,13 +46,31 @@ javac *.java
 java Main
 ```
 
+## Project Structure
+
+```text
+Java-Task3-ATMInterface/
+├── Main.java
+├── ATM.java
+├── Account.java
+├── Bank.java
+├── Transaction.java
+├── README.md
+└── screenshots/
+```
+
 ## Learning Outcomes
-- Understanding Java classes and objects.
-- Using constructors and methods.
+- Understanding classes and objects.
 - Implementing encapsulation.
+- Using constructors and methods.
 - Working with ArrayList.
 - Handling user input.
-- Implementing basic banking operations.
+- Implementing banking operations.
 
 ## Note
-This is an educational console-based project. Account information and transaction history are stored in memory and reset when the application closes.
+This is an educational project. Account balances and transaction history are stored in memory and reset when the application closes.
+
+### Developed By
+B. Aashritha
+
+Java Development Intern – Oasis Infobyte (OIBSIP)
